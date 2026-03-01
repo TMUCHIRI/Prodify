@@ -1,0 +1,23 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+        "lib": [
+            "ES2020",
+            "DOM",
+            "DOM.Iterable"
+        ],
+        "jsx": "react",
+        "module": "ESNext",
+        "target": "ES2020",
+        "outDir": "out/ui"
+    },
+    "include": [
+        "src/ui/**/*",
+        "src/types/**/*"
+    ],
+    "exclude": [
+        "node_modules",
+        ".vscode-test"
+    ]
+}
+
